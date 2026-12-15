@@ -15,11 +15,13 @@ In der Vorschau könnt ihr die Dialoge im Gerichtssaal auf Deutsch lesen. **Der 
 
 ## Screenshots
 
-Hier folgen zwei Collagen mit Szenen aus der deutschen Vorschau.
+### Deutsche Dialoge und Zwischensequenzen
 
-<!-- ![Deutsche Spieltexte in der Vorschau v0.1 – Collage 1](screenshots/collage-1.png) -->
+![Spielszenen mit deutschen Dialogen und Untertiteln](screenshots/Ace_Attorney_Original_Screenshots_Collage%20%281%29.png)
 
-<!-- ![Deutsche Spieltexte in der Vorschau v0.1 – Collage 2](screenshots/collage-2.png) -->
+### Überarbeitete deutsche Sprechblasen
+
+![Die Sprechblasen „Einspruch!“ und „Ja!“ auf Deutsch](screenshots/TGAAC_Collage_Einspruch_und_Ja.png)
 
 ## Download und Installation
 
