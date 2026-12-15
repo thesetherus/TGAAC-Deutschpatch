@@ -4,18 +4,30 @@
 
 Wer in einer Zeugenaussage einen Widerspruch sucht, achtet auf jedes Wort. Mit diesem Deutschpatch möchte ich euch ermöglichen, Ryunosukes Fälle auf Deutsch zu verfolgen und selbst den entscheidenden Hinweis zu entdecken.
 
-[**Vorschau herunterladen**](https://drive.google.com/file/d/1Ph8SUtcCvdsoZ16QkJEkoYADPZ1Fhgx7/view) · [Projekt auf Steam](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) · [Changelog](CHANGELOG.md)
+[**Vorschau v0.1 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1) · [Projekt auf Steam](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) · [Changelog](CHANGELOG.md)
 
 ## Entwicklungsstand
 
 > **v0.1 Pre-Release · Erste spielbare Vorschau**<br>
 > Die erste Hälfte des ersten Falls ist auf Deutsch spielbar und vollständig qualitätsgeprüft.
 
-Die Lokalisierung ist in Arbeit. Die Vorschau gibt euch einen ersten Eindruck davon, wie sich die Figuren auf Deutsch anhören und wie sich die Dialoge im Gerichtssaal lesen. Die Qualitätsprüfung bezieht sich auf den genannten Abschnitt. Eine vollständige Übersetzung beider Spiele steht noch aus.
+In der Vorschau könnt ihr die Dialoge im Gerichtssaal auf Deutsch lesen. **Der Patch enthält keine deutsche Synchronisation.** Die Übersetzung beider Spiele ist noch in Arbeit.
+
+## Screenshots
+
+Hier folgen zwei Collagen mit Szenen aus der deutschen Vorschau.
+
+<!-- ![Deutsche Spieltexte in der Vorschau v0.1 – Collage 1](screenshots/collage-1.png) -->
+
+<!-- ![Deutsche Spieltexte in der Vorschau v0.1 – Collage 2](screenshots/collage-2.png) -->
 
 ## Download und Installation
 
-[**Deutschpatch v0.1 Pre-Release bei Google Drive herunterladen**](https://drive.google.com/file/d/1Ph8SUtcCvdsoZ16QkJEkoYADPZ1Fhgx7/view)
+[**Deutschpatch v0.1 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1)
+
+Öffnet auf der Release-Seite den Bereich **Assets** und ladet die Datei `TGAAC_Deutsch-Patch_v0.1.Prerelease.rar` herunter.
+
+Alternativ könnt ihr [v0.1 über Google Drive herunterladen](https://drive.google.com/file/d/1Ph8SUtcCvdsoZ16QkJEkoYADPZ1Fhgx7/view)
 
 Ihr benötigt eine eigene, rechtmäßig erworbene Ausgabe von *The Great Ace Attorney Chronicles*. Das Spiel selbst ist hier nicht enthalten.
 
