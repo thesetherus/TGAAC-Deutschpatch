@@ -4,14 +4,14 @@
 
 Wer in einer Zeugenaussage einen Widerspruch sucht, achtet auf jedes Wort. Mit diesem Deutschpatch möchte ich euch ermöglichen, Ryunosukes Fälle auf Deutsch zu verfolgen und selbst den entscheidenden Hinweis zu entdecken.
 
-[**Vorschau v0.1 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1) · [Projekt auf Steam](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) · [Changelog](CHANGELOG.md)
+[**Vorschau v0.1.5 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1.5) · [Projekt auf Steam](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) · [Changelog](CHANGELOG.md)
 
 ## Entwicklungsstand
 
-> **v0.1 Pre-Release · Erste spielbare Vorschau**<br>
-> Die erste Hälfte des ersten Falls ist auf Deutsch spielbar und vollständig qualitätsgeprüft.
+> **v0.1.5 · Fall 1 und Eskapade 1**<br>
+> Alle sechs Kapitel des ersten Falls, Eskapade 1 und alle 30 Erfolge sind auf Deutsch spielbar.
 
-In der Vorschau könnt ihr die Dialoge im Gerichtssaal auf Deutsch lesen. **Der Patch enthält keine deutsche Synchronisation.** Die Übersetzung beider Spiele ist noch in Arbeit.
+Die weiteren Fälle und Eskapaden sind noch in Arbeit. **Der Patch enthält keine deutsche Synchronisation.**
 
 ## Screenshots
 
@@ -25,15 +25,16 @@ In der Vorschau könnt ihr die Dialoge im Gerichtssaal auf Deutsch lesen. **Der 
 
 ## Download und Installation
 
-[**Deutschpatch v0.1 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1)
+[**Deutschpatch v0.1.5 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1.5) · [Alternativer Download über Google Drive](https://drive.google.com/file/d/1ChQ8f8L6pYn1q8bQkGCeQB_1JCCWHCEU/view?usp=drive_link)
 
-Öffnet auf der Release-Seite den Bereich **Assets** und ladet die Datei `TGAAC_Deutsch-Patch_v0.1.Prerelease.rar` herunter.
+Ihr benötigt die Steam-Version von *The Great Ace Attorney Chronicles* für Windows. Das Spiel selbst ist nicht enthalten.
 
-Alternativ könnt ihr [v0.1 über Google Drive herunterladen](https://drive.google.com/file/d/1Ph8SUtcCvdsoZ16QkJEkoYADPZ1Fhgx7/view)
+1. Ladet `TGAAC_Deutsch-Patch_v0.1.5.rar` unter **Assets** oder [über Google Drive](https://drive.google.com/file/d/1ChQ8f8L6pYn1q8bQkGCeQB_1JCCWHCEU/view?usp=drive_link) herunter und entpackt das Archiv.
+2. Schließt das Spiel und startet `TGAAC_Deutsch-Patch_v0.1.5.exe`.
+3. Prüft den Spielordner und klickt auf **Deutsch-Patch v0.1.5 installieren**.
+4. Wählt im Spielmenü **Englisch** als Sprache.
 
-Ihr benötigt eine eigene, rechtmäßig erworbene Ausgabe von *The Great Ace Attorney Chronicles*. Das Spiel selbst ist hier nicht enthalten.
-
-Konkrete Installationsschritte und unterstützte Spielversionen sind hier noch nicht dokumentiert. Prüft vor der Installation, ob dem Download eine Anleitung beiliegt. Falls ihr unsicher seid, fragt bitte im [Steam-Projektbeitrag](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) nach, bevor ihr Spieldateien verändert.
+**Update von v0.1** – Mit einem intakten Ordner `Backup_Englisch` könnt ihr die neue Version direkt installieren. Bewahrt diesen Ordner für die Wiederherstellung auf.
 
 ## Wie die Übersetzung entsteht
 
