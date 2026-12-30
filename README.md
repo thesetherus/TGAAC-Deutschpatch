@@ -4,12 +4,12 @@
 
 Wer in einer Zeugenaussage einen Widerspruch sucht, achtet auf jedes Wort. Mit diesem Deutschpatch möchte ich euch ermöglichen, Ryunosukes Fälle auf Deutsch zu verfolgen und selbst den entscheidenden Hinweis zu entdecken.
 
-[**Vorschau v0.1.5 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1.5) · [Projekt auf Steam](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) · [Changelog](CHANGELOG.md)
+[**Version 0.2 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.2) · [Projekt auf Steam](https://steamcommunity.com/app/1158850/discussions/0/567053482373282838) · [Changelog](CHANGELOG.md)
 
 ## Entwicklungsstand
 
-> **v0.1.5 · Fall 1 und Eskapade 1**<br>
-> Alle sechs Kapitel des ersten Falls, Eskapade 1 und alle 30 Erfolge sind auf Deutsch spielbar.
+> **v0.2 · Fall 1–2 und Eskapade 1–2**<br>
+> Die ersten beiden Fälle und Eskapaden sind vollständig auf Deutsch spielbar. Auch die Extras sind bis auf die Eskapaden 3 bis 8 übersetzt. Neu ist ein Installer für Linux und das Steam Deck.
 
 Die weiteren Fälle und Eskapaden sind noch in Arbeit. **Der Patch enthält keine deutsche Synchronisation.**
 
@@ -25,16 +25,36 @@ Die weiteren Fälle und Eskapaden sind noch in Arbeit. **Der Patch enthält kein
 
 ## Download und Installation
 
-[**Deutschpatch v0.1.5 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.1.5) · [Alternativer Download über Google Drive](https://drive.google.com/file/d/1ChQ8f8L6pYn1q8bQkGCeQB_1JCCWHCEU/view?usp=drive_link)
+[**Deutschpatch v0.2 auf GitHub herunterladen**](https://github.com/thesetherus/TGAAC-Deutschpatch/releases/tag/v0.2)
 
-Ihr benötigt die Steam-Version von *The Great Ace Attorney Chronicles* für Windows. Das Spiel selbst ist nicht enthalten.
+| System | Datei | Alternative |
+|---|---|---|
+| **Windows** | `TGAAC_Deutsch-Patch_v0.2.rar` unter **Assets** | [Google Drive](https://drive.google.com/file/d/1kwAsZX2I1hjBZ6_sYMQ-0xxyPeOmVTTJ/view?usp=sharing) |
+| **Linux und Steam Deck** | `TGAAC_Deutsch-Patch_v0.2_Linux_SteamDeck.tar.gz` unter **Assets** | [Google Drive](https://drive.google.com/file/d/19NDYaPzchWtKEK_L6QArJwseea39d-Ee/view?usp=sharing) |
 
-1. Ladet `TGAAC_Deutsch-Patch_v0.1.5.rar` unter **Assets** oder [über Google Drive](https://drive.google.com/file/d/1ChQ8f8L6pYn1q8bQkGCeQB_1JCCWHCEU/view?usp=drive_link) herunter und entpackt das Archiv.
-2. Schließt das Spiel und startet `TGAAC_Deutsch-Patch_v0.1.5.exe`.
-3. Prüft den Spielordner und klickt auf **Deutsch-Patch v0.1.5 installieren**.
+Ihr benötigt die Steam-Version von *The Great Ace Attorney Chronicles*. Das Spiel selbst ist nicht enthalten.
+
+### Installation unter Windows
+
+1. Entpackt das Archiv und schließt das Spiel.
+2. Startet `TGAAC_Deutsch-Patch_v0.2.exe`.
+3. Prüft den Spielordner und klickt auf **Deutsch-Patch v0.2 installieren**.
 4. Wählt im Spielmenü **Englisch** als Sprache.
 
-**Update von v0.1** – Mit einem intakten Ordner `Backup_Englisch` könnt ihr die neue Version direkt installieren. Bewahrt diesen Ordner für die Wiederherstellung auf.
+### Installation unter Linux und auf dem Steam Deck
+
+1. Wechselt auf dem Steam Deck in den Desktop-Modus (STEAM-Taste → Ein/Aus → Zum Desktop wechseln).
+2. Entpackt das Archiv per Rechtsklick und schließt das Spiel.
+3. Öffnet die AppImage-Datei per Doppelklick und bestätigt die Rückfrage mit **Starten**.
+4. Klickt auf **Deutsch-Patch v0.2 installieren** und wählt im Spielmenü **Englisch** als Sprache.
+
+Der Installer sucht auch auf der microSD-Karte nach dem Spiel. Getestet habe ich ihn unter Linux, aber noch nicht auf einem echten Steam Deck. Über Rückmeldungen dazu freue ich mich besonders.
+
+### Update von v0.1 oder v0.1.5
+
+Installiert v0.2 einfach über die alte Version. Der Ordner `Backup_Englisch` muss dafür noch im Spielordner liegen. Fehlt er, lasst in Steam zuerst die Spieldateien auf Fehler überprüfen und startet danach den Installer. Eure Spielstände bleiben unberührt.
+
+Bewahrt `Backup_Englisch` auf. Mit **Originalzustand wiederherstellen** könnt ihr den Patch jederzeit wieder entfernen.
 
 ## Wie die Übersetzung entsteht
 
@@ -46,7 +66,7 @@ Klingt eine Formulierung holprig? Passt ein Begriff nicht zu einer früheren Aus
 
 Mit diesen Angaben kann ich die Stelle leichter finden und prüfen.
 
-- **Version** des Deutschpatches und bei technischen Problemen auch eure Plattform
+- **Version** des Deutschpatches und bei technischen Problemen auch euer System (Windows, Linux oder Steam Deck)
 - **Fundstelle** mit Fall, Szene und sprechender Figur
 - **Beobachtung** mit dem genauen Wortlaut oder den Schritten, die zum Fehler geführt haben
 - **Optional** ein Screenshot oder euer Formulierungsvorschlag
